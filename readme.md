@@ -1,6 +1,6 @@
 # anomalous-crates-veil-protocol
 
-anomalous-veil-protocol. This unit mounts at `crates/veil-protocol` in
+Request and reply protocol for Anomalous compatibility services. This unit mounts at `crates/veil-protocol` in
 [Anomalous](https://github.com/exec-software/exec-anomalous).
 
 ## Build and test
